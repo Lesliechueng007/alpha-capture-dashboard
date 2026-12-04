@@ -1,22 +1,22 @@
 # Alpha Watchlist Snapshot
 
-- Generated at (UTC): 2026-12-03T10:06:23.335815+00:00
+- Generated at (UTC): 2026-12-04T07:08:58.908521+00:00
 
 ## Hyperliquid (HYPE)
 
 - Sector: derivatives
 - CoinGecko ID: hyperliquid
-- Price: $60.33
-- Market Cap: $14.33B
-- FDV: $57.29B
+- Price: $63.03
+- Market Cap: $14.95B
+- FDV: $59.74B
 - FDV/MCAP: 4.00 (WARN)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.21B
-- 24h Volume/MCAP: 8.41% (NORMAL)
-- 7d Price Change: -1.89%
-- 30d Price Change: -28.44%
+- 24h Volume: $2.44B
+- 24h Volume/MCAP: 16.34% (HOT)
+- 7d Price Change: -4.69%
+- 30d Price Change: -25.57%
 - Circulating / Max Supply: 23.76%
-- CoinGecko Market Cap Rank: 10
+- CoinGecko Market Cap Rank: 11
 
 ### Alpha Thesis
 - 协议交易手续费通过 Assistance Fund 自动换成 HYPE 并销毁，形成通缩锚。
@@ -34,16 +34,16 @@
 - Sector: base_ai_agent
 - CoinGecko ID: bankercoin-2
 - Price: $0.0002
-- Market Cap: $19.11M
-- FDV: $19.11M
+- Market Cap: $18.88M
+- FDV: $18.88M
 - FDV/MCAP: 1.00 (OK)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.14M
-- 24h Volume/MCAP: 5.99% (NORMAL)
-- 7d Price Change: -10.59%
-- 30d Price Change: -27.16%
+- 24h Volume: $1.49M
+- 24h Volume/MCAP: 7.90% (NORMAL)
+- 7d Price Change: -12.10%
+- 30d Price Change: -29.22%
 - Circulating / Max Supply: 100.00%
-- CoinGecko Market Cap Rank: 751
+- CoinGecko Market Cap Rank: 757
 
 ### Alpha Thesis
 - Base 链 AI Agent 发行与工具定位，若生态扩张将带来平台型网络效应。
@@ -60,15 +60,15 @@
 
 - Sector: stablecoin_ai_payment
 - CoinGecko ID: circle-xstock
-- Price: $45.64
-- Market Cap: $94.09M
-- FDV: $215.70M
-- FDV/MCAP: 2.29 (WARN)
+- Price: $44.60
+- Market Cap: $92.46M
+- FDV: $214.86M
+- FDV/MCAP: 2.32 (WARN)
 - Valuation Source: CoinGecko (equity override failed: HTTP Error 404: Not Found)
-- 24h Volume: $8.69M
-- 24h Volume/MCAP: 9.23% (NORMAL)
-- 7d Price Change: -7.01%
-- 30d Price Change: -36.81%
+- 24h Volume: $15.79M
+- 24h Volume/MCAP: 17.07% (NORMAL)
+- 7d Price Change: -11.74%
+- 30d Price Change: -40.48%
 - Circulating / Max Supply: N/A
 - CoinGecko Market Cap Rank: 241
 
