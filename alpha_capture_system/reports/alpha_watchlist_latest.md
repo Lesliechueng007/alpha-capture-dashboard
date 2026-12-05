@@ -1,22 +1,22 @@
 # Alpha Watchlist Snapshot
 
-- Generated at (UTC): 2026-12-05T04:21:42.528305+00:00
+- Generated at (UTC): 2026-12-05T13:37:44.830500+00:00
 
 ## Hyperliquid (HYPE)
 
 - Sector: derivatives
 - CoinGecko ID: hyperliquid
-- Price: $60.19
-- Market Cap: $14.30B
-- FDV: $57.18B
+- Price: $56.11
+- Market Cap: $13.33B
+- FDV: $53.29B
 - FDV/MCAP: 4.00 (WARN)
 - Valuation Source: CoinGecko
-- 24h Volume: $2.22B
-- 24h Volume/MCAP: 15.50% (HOT)
-- 7d Price Change: -6.38%
-- 30d Price Change: -27.97%
+- 24h Volume: $2.25B
+- 24h Volume/MCAP: 16.89% (HOT)
+- 7d Price Change: -10.55%
+- 30d Price Change: -31.37%
 - Circulating / Max Supply: 23.76%
-- CoinGecko Market Cap Rank: 11
+- CoinGecko Market Cap Rank: 10
 
 ### Alpha Thesis
 - 协议交易手续费通过 Assistance Fund 自动换成 HYPE 并销毁，形成通缩锚。
@@ -34,16 +34,16 @@
 - Sector: base_ai_agent
 - CoinGecko ID: bankercoin-2
 - Price: $0.0002
-- Market Cap: $17.76M
-- FDV: $17.76M
+- Market Cap: $16.44M
+- FDV: $16.44M
 - FDV/MCAP: 1.00 (OK)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.44M
-- 24h Volume/MCAP: 8.09% (NORMAL)
-- 7d Price Change: -14.07%
-- 30d Price Change: -36.85%
+- 24h Volume: $1.33M
+- 24h Volume/MCAP: 8.07% (NORMAL)
+- 7d Price Change: -20.45%
+- 30d Price Change: -40.12%
 - Circulating / Max Supply: 100.00%
-- CoinGecko Market Cap Rank: 740
+- CoinGecko Market Cap Rank: 756
 
 ### Alpha Thesis
 - Base 链 AI Agent 发行与工具定位，若生态扩张将带来平台型网络效应。
@@ -60,17 +60,17 @@
 
 - Sector: stablecoin_ai_payment
 - CoinGecko ID: circle-xstock
-- Price: $43.27
-- Market Cap: $90.20M
-- FDV: $208.48M
+- Price: $40.65
+- Market Cap: $84.74M
+- FDV: $195.86M
 - FDV/MCAP: 2.31 (WARN)
 - Valuation Source: CoinGecko (equity override failed: HTTP Error 404: Not Found)
-- 24h Volume: $13.50M
-- 24h Volume/MCAP: 14.96% (NORMAL)
-- 7d Price Change: -12.96%
-- 30d Price Change: -42.92%
+- 24h Volume: $17.74M
+- 24h Volume/MCAP: 20.93% (HOT)
+- 7d Price Change: -17.06%
+- 30d Price Change: -45.15%
 - Circulating / Max Supply: N/A
-- CoinGecko Market Cap Rank: 230
+- CoinGecko Market Cap Rank: 236
 
 ### Alpha Thesis
 - 稳定币支付基础设施叠加 AI 支付叙事，具备跨场景扩张潜力。
