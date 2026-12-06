@@ -1,20 +1,20 @@
 # Alpha Watchlist Snapshot
 
-- Generated at (UTC): 2026-12-06T11:26:51.088468+00:00
+- Generated at (UTC): 2026-12-06T19:27:50.401984+00:00
 
 ## Hyperliquid (HYPE)
 
 - Sector: derivatives
 - CoinGecko ID: hyperliquid
-- Price: $62.05
-- Market Cap: $14.74B
-- FDV: $58.93B
+- Price: $62.41
+- Market Cap: $14.83B
+- FDV: $59.27B
 - FDV/MCAP: 4.00 (WARN)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.42B
-- 24h Volume/MCAP: 9.63% (NORMAL)
-- 7d Price Change: 1.10%
-- 30d Price Change: -20.51%
+- 24h Volume: $1.02B
+- 24h Volume/MCAP: 6.90% (NORMAL)
+- 7d Price Change: -5.51%
+- 30d Price Change: -20.23%
 - Circulating / Max Supply: 23.76%
 - CoinGecko Market Cap Rank: 10
 
@@ -34,16 +34,16 @@
 - Sector: base_ai_agent
 - CoinGecko ID: bankercoin-2
 - Price: $0.0002
-- Market Cap: $18.28M
-- FDV: $18.28M
+- Market Cap: $18.67M
+- FDV: $18.67M
 - FDV/MCAP: 1.00 (OK)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.30M
-- 24h Volume/MCAP: 7.12% (NORMAL)
-- 7d Price Change: -9.93%
-- 30d Price Change: -29.78%
+- 24h Volume: $1.23M
+- 24h Volume/MCAP: 6.61% (NORMAL)
+- 7d Price Change: -10.72%
+- 30d Price Change: -28.97%
 - Circulating / Max Supply: 100.00%
-- CoinGecko Market Cap Rank: 724
+- CoinGecko Market Cap Rank: 726
 
 ### Alpha Thesis
 - Base 链 AI Agent 发行与工具定位，若生态扩张将带来平台型网络效应。
@@ -60,17 +60,17 @@
 
 - Sector: stablecoin_ai_payment
 - CoinGecko ID: circle-xstock
-- Price: $44.43
-- Market Cap: $92.62M
-- FDV: $214.08M
+- Price: $44.40
+- Market Cap: $92.55M
+- FDV: $213.91M
 - FDV/MCAP: 2.31 (WARN)
 - Valuation Source: CoinGecko (equity override failed: HTTP Error 404: Not Found)
-- 24h Volume: $23.59M
-- 24h Volume/MCAP: 25.47% (HOT)
-- 7d Price Change: -8.10%
-- 30d Price Change: -35.77%
+- 24h Volume: $14.45M
+- 24h Volume/MCAP: 15.61% (NORMAL)
+- 7d Price Change: -12.23%
+- 30d Price Change: -34.27%
 - Circulating / Max Supply: N/A
-- CoinGecko Market Cap Rank: 230
+- CoinGecko Market Cap Rank: 231
 
 ### Alpha Thesis
 - 稳定币支付基础设施叠加 AI 支付叙事，具备跨场景扩张潜力。
