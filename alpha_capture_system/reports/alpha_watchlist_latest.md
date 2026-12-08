@@ -1,20 +1,20 @@
 # Alpha Watchlist Snapshot
 
-- Generated at (UTC): 2026-12-08T10:29:21.828047+00:00
+- Generated at (UTC): 2026-12-08T22:01:39.038990+00:00
 
 ## Hyperliquid (HYPE)
 
 - Sector: derivatives
 - CoinGecko ID: hyperliquid
-- Price: $59.51
-- Market Cap: $14.14B
-- FDV: $56.51B
+- Price: $59.28
+- Market Cap: $14.08B
+- FDV: $56.31B
 - FDV/MCAP: 4.00 (WARN)
 - Valuation Source: CoinGecko
-- 24h Volume: $922.47M
-- 24h Volume/MCAP: 6.53% (NORMAL)
-- 7d Price Change: -14.22%
-- 30d Price Change: -22.85%
+- 24h Volume: $776.45M
+- 24h Volume/MCAP: 5.51% (NORMAL)
+- 7d Price Change: -13.16%
+- 30d Price Change: -20.00%
 - Circulating / Max Supply: 23.76%
 - CoinGecko Market Cap Rank: 10
 
@@ -34,16 +34,16 @@
 - Sector: base_ai_agent
 - CoinGecko ID: bankercoin-2
 - Price: $0.0002
-- Market Cap: $18.04M
-- FDV: $18.04M
+- Market Cap: $17.58M
+- FDV: $17.58M
 - FDV/MCAP: 1.00 (OK)
 - Valuation Source: CoinGecko
-- 24h Volume: $839,726
-- 24h Volume/MCAP: 4.65% (NORMAL)
-- 7d Price Change: -20.19%
-- 30d Price Change: -28.86%
+- 24h Volume: $863,187
+- 24h Volume/MCAP: 4.91% (NORMAL)
+- 7d Price Change: -20.48%
+- 30d Price Change: -29.00%
 - Circulating / Max Supply: 100.00%
-- CoinGecko Market Cap Rank: 739
+- CoinGecko Market Cap Rank: 748
 
 ### Alpha Thesis
 - Base 链 AI Agent 发行与工具定位，若生态扩张将带来平台型网络效应。
@@ -60,17 +60,17 @@
 
 - Sector: stablecoin_ai_payment
 - CoinGecko ID: circle-xstock
-- Price: $46.04
-- Market Cap: $98.54M
-- FDV: $223.80M
-- FDV/MCAP: 2.27 (WARN)
+- Price: $46.50
+- Market Cap: $100.69M
+- FDV: $226.08M
+- FDV/MCAP: 2.25 (WARN)
 - Valuation Source: CoinGecko (equity override failed: HTTP Error 404: Not Found)
-- 24h Volume: $10.30M
-- 24h Volume/MCAP: 10.45% (NORMAL)
-- 7d Price Change: -10.37%
-- 30d Price Change: -31.70%
+- 24h Volume: $6.48M
+- 24h Volume/MCAP: 6.44% (NORMAL)
+- 7d Price Change: -6.47%
+- 30d Price Change: -28.95%
 - Circulating / Max Supply: N/A
-- CoinGecko Market Cap Rank: 228
+- CoinGecko Market Cap Rank: 223
 
 ### Alpha Thesis
 - 稳定币支付基础设施叠加 AI 支付叙事，具备跨场景扩张潜力。
