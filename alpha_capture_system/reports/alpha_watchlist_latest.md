@@ -1,21 +1,21 @@
 # Alpha Watchlist Snapshot
 
-- Generated at (UTC): 2026-12-13T02:12:31.731951+00:00
+- Generated at (UTC): 2026-12-13T16:03:11.359862+00:00
 
 ## Hyperliquid (HYPE)
 
 - Sector: derivatives
 - CoinGecko ID: hyperliquid
-- Price: $59.66
-- Market Cap: $14.17B
-- FDV: $56.65B
+- Price: $61.36
+- Market Cap: $14.58B
+- FDV: $58.27B
 - FDV/MCAP: 4.00 (WARN)
 - Valuation Source: CoinGecko
-- 24h Volume: $387.40M
-- 24h Volume/MCAP: 2.73% (NORMAL)
-- 7d Price Change: 0.82%
-- 30d Price Change: -17.98%
-- Circulating / Max Supply: 23.76%
+- 24h Volume: $567.55M
+- 24h Volume/MCAP: 3.89% (NORMAL)
+- 7d Price Change: -0.53%
+- 30d Price Change: -16.01%
+- Circulating / Max Supply: 23.75%
 - CoinGecko Market Cap Rank: 10
 
 ### Alpha Thesis
@@ -34,16 +34,16 @@
 - Sector: base_ai_agent
 - CoinGecko ID: bankercoin-2
 - Price: $0.0002
-- Market Cap: $16.66M
-- FDV: $16.66M
+- Market Cap: $16.30M
+- FDV: $16.30M
 - FDV/MCAP: 1.00 (OK)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.07M
-- 24h Volume/MCAP: 6.41% (NORMAL)
-- 7d Price Change: -5.65%
-- 30d Price Change: -32.22%
+- 24h Volume: $1.10M
+- 24h Volume/MCAP: 6.72% (NORMAL)
+- 7d Price Change: -12.33%
+- 30d Price Change: -30.94%
 - Circulating / Max Supply: 100.00%
-- CoinGecko Market Cap Rank: 787
+- CoinGecko Market Cap Rank: 792
 
 ### Alpha Thesis
 - Base 链 AI Agent 发行与工具定位，若生态扩张将带来平台型网络效应。
@@ -60,17 +60,17 @@
 
 - Sector: stablecoin_ai_payment
 - CoinGecko ID: circle-xstock
-- Price: $45.54
-- Market Cap: $102.07M
-- FDV: $227.40M
+- Price: $45.49
+- Market Cap: $101.96M
+- FDV: $227.16M
 - FDV/MCAP: 2.23 (WARN)
 - Valuation Source: CoinGecko (equity override failed: HTTP Error 404: Not Found)
-- 24h Volume: $827,140
-- 24h Volume/MCAP: 0.81% (LOW)
-- 7d Price Change: 5.49%
-- 30d Price Change: -28.97%
+- 24h Volume: $981,620
+- 24h Volume/MCAP: 0.96% (LOW)
+- 7d Price Change: 0.85%
+- 30d Price Change: -26.57%
 - Circulating / Max Supply: N/A
-- CoinGecko Market Cap Rank: 225
+- CoinGecko Market Cap Rank: 223
 
 ### Alpha Thesis
 - 稳定币支付基础设施叠加 AI 支付叙事，具备跨场景扩张潜力。
