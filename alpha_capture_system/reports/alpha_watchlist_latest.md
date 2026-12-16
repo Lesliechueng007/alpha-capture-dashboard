@@ -1,20 +1,20 @@
 # Alpha Watchlist Snapshot
 
-- Generated at (UTC): 2026-12-15T21:59:41.319854+00:00
+- Generated at (UTC): 2026-12-16T19:47:05.039234+00:00
 
 ## Hyperliquid (HYPE)
 
 - Sector: derivatives
 - CoinGecko ID: hyperliquid
-- Price: $63.22
-- Market Cap: $15.02B
-- FDV: $60.03B
+- Price: $62.94
+- Market Cap: $14.95B
+- FDV: $59.77B
 - FDV/MCAP: 4.00 (WARN)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.09B
-- 24h Volume/MCAP: 7.24% (NORMAL)
-- 7d Price Change: 5.93%
-- 30d Price Change: -6.76%
+- 24h Volume: $952.69M
+- 24h Volume/MCAP: 6.37% (NORMAL)
+- 7d Price Change: -0.67%
+- 30d Price Change: -6.48%
 - Circulating / Max Supply: 23.75%
 - CoinGecko Market Cap Rank: 10
 
@@ -33,17 +33,17 @@
 
 - Sector: base_ai_agent
 - CoinGecko ID: bankercoin-2
-- Price: $0.0002
-- Market Cap: $15.48M
-- FDV: $15.48M
+- Price: $0.0001
+- Market Cap: $14.97M
+- FDV: $14.97M
 - FDV/MCAP: 1.00 (OK)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.47M
-- 24h Volume/MCAP: 9.49% (NORMAL)
-- 7d Price Change: -11.97%
-- 30d Price Change: -33.21%
+- 24h Volume: $1.46M
+- 24h Volume/MCAP: 9.75% (NORMAL)
+- 7d Price Change: -16.56%
+- 30d Price Change: -33.06%
 - Circulating / Max Supply: 100.00%
-- CoinGecko Market Cap Rank: 802
+- CoinGecko Market Cap Rank: 820
 
 ### Alpha Thesis
 - Base 链 AI Agent 发行与工具定位，若生态扩张将带来平台型网络效应。
@@ -60,17 +60,17 @@
 
 - Sector: stablecoin_ai_payment
 - CoinGecko ID: circle-xstock
-- Price: $40.67
-- Market Cap: $92.40M
-- FDV: $203.13M
-- FDV/MCAP: 2.20 (WARN)
+- Price: $40.43
+- Market Cap: $92.01M
+- FDV: $205.92M
+- FDV/MCAP: 2.24 (WARN)
 - Valuation Source: CoinGecko (equity override failed: HTTP Error 404: Not Found)
-- 24h Volume: $8.36M
-- 24h Volume/MCAP: 9.04% (NORMAL)
-- 7d Price Change: -12.53%
-- 30d Price Change: -30.26%
+- 24h Volume: $8.44M
+- 24h Volume/MCAP: 9.18% (NORMAL)
+- 7d Price Change: -18.00%
+- 30d Price Change: -30.07%
 - Circulating / Max Supply: N/A
-- CoinGecko Market Cap Rank: 235
+- CoinGecko Market Cap Rank: 236
 
 ### Alpha Thesis
 - 稳定币支付基础设施叠加 AI 支付叙事，具备跨场景扩张潜力。
