@@ -1,20 +1,20 @@
 # Alpha Watchlist Snapshot
 
-- Generated at (UTC): 2026-12-19T18:07:01.392501+00:00
+- Generated at (UTC): 2026-12-19T21:17:18.964073+00:00
 
 ## Hyperliquid (HYPE)
 
 - Sector: derivatives
 - CoinGecko ID: hyperliquid
-- Price: $65.66
-- Market Cap: $15.45B
-- FDV: $62.25B
+- Price: $66.66
+- Market Cap: $15.68B
+- FDV: $63.18B
 - FDV/MCAP: 4.03 (WARN)
 - Valuation Source: CoinGecko
-- 24h Volume: $574.22M
-- 24h Volume/MCAP: 3.72% (NORMAL)
-- 7d Price Change: 10.46%
-- 30d Price Change: -4.67%
+- 24h Volume: $594.60M
+- 24h Volume/MCAP: 3.79% (NORMAL)
+- 7d Price Change: 11.96%
+- 30d Price Change: -1.59%
 - Circulating / Max Supply: 23.54%
 - CoinGecko Market Cap Rank: 10
 
@@ -34,16 +34,16 @@
 - Sector: base_ai_agent
 - CoinGecko ID: bankercoin-2
 - Price: $0.0002
-- Market Cap: $17.63M
-- FDV: $17.63M
+- Market Cap: $17.54M
+- FDV: $17.54M
 - FDV/MCAP: 1.00 (OK)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.31M
-- 24h Volume/MCAP: 7.43% (NORMAL)
-- 7d Price Change: 3.82%
-- 30d Price Change: -17.21%
+- 24h Volume: $1.27M
+- 24h Volume/MCAP: 7.22% (NORMAL)
+- 7d Price Change: 5.58%
+- 30d Price Change: -17.92%
 - Circulating / Max Supply: 100.00%
-- CoinGecko Market Cap Rank: 763
+- CoinGecko Market Cap Rank: 764
 
 ### Alpha Thesis
 - Base 链 AI Agent 发行与工具定位，若生态扩张将带来平台型网络效应。
@@ -60,17 +60,17 @@
 
 - Sector: stablecoin_ai_payment
 - CoinGecko ID: circle-xstock
-- Price: $46.56
-- Market Cap: $104.45M
-- FDV: $237.10M
+- Price: $46.96
+- Market Cap: $105.36M
+- FDV: $239.16M
 - FDV/MCAP: 2.27 (WARN)
-- Valuation Source: CoinGecko (equity override failed: HTTP Error 404: Not Found)
-- 24h Volume: $1.89M
-- 24h Volume/MCAP: 1.81% (NORMAL)
-- 7d Price Change: 2.04%
-- 30d Price Change: -13.25%
+- Valuation Source: CoinGecko (equity override failed: <urlopen error timed out>)
+- 24h Volume: $1.46M
+- 24h Volume/MCAP: 1.38% (NORMAL)
+- 7d Price Change: 3.31%
+- 30d Price Change: -9.61%
 - Circulating / Max Supply: N/A
-- CoinGecko Market Cap Rank: 221
+- CoinGecko Market Cap Rank: 219
 
 ### Alpha Thesis
 - 稳定币支付基础设施叠加 AI 支付叙事，具备跨场景扩张潜力。
