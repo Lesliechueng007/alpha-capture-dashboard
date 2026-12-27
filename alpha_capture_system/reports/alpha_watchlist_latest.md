@@ -1,20 +1,20 @@
 # Alpha Watchlist Snapshot
 
-- Generated at (UTC): 2026-12-27T00:48:16.214865+00:00
+- Generated at (UTC): 2026-12-27T06:52:32.339405+00:00
 
 ## Hyperliquid (HYPE)
 
 - Sector: derivatives
 - CoinGecko ID: hyperliquid
-- Price: $69.27
-- Market Cap: $16.28B
-- FDV: $65.68B
+- Price: $68.95
+- Market Cap: $16.21B
+- FDV: $65.36B
 - FDV/MCAP: 4.03 (WARN)
 - Valuation Source: CoinGecko
-- 24h Volume: $267.64M
-- 24h Volume/MCAP: 1.64% (LOW)
-- 7d Price Change: 4.14%
-- 30d Price Change: 11.31%
+- 24h Volume: $238.97M
+- 24h Volume/MCAP: 1.47% (LOW)
+- 7d Price Change: 4.60%
+- 30d Price Change: 4.55%
 - Circulating / Max Supply: 23.50%
 - CoinGecko Market Cap Rank: 10
 
@@ -34,16 +34,16 @@
 - Sector: base_ai_agent
 - CoinGecko ID: bankercoin-2
 - Price: $0.0002
-- Market Cap: $17.70M
-- FDV: $17.70M
+- Market Cap: $18.40M
+- FDV: $18.40M
 - FDV/MCAP: 1.00 (OK)
 - Valuation Source: CoinGecko
-- 24h Volume: $1.00M
-- 24h Volume/MCAP: 5.67% (NORMAL)
-- 7d Price Change: 2.21%
-- 30d Price Change: -13.98%
+- 24h Volume: $1.10M
+- 24h Volume/MCAP: 5.97% (NORMAL)
+- 7d Price Change: 7.69%
+- 30d Price Change: -14.24%
 - Circulating / Max Supply: 100.00%
-- CoinGecko Market Cap Rank: 757
+- CoinGecko Market Cap Rank: 747
 
 ### Alpha Thesis
 - Base 链 AI Agent 发行与工具定位，若生态扩张将带来平台型网络效应。
@@ -60,17 +60,17 @@
 
 - Sector: stablecoin_ai_payment
 - CoinGecko ID: circle-xstock
-- Price: $48.00
-- Market Cap: $107.07M
-- FDV: $244.45M
+- Price: $47.88
+- Market Cap: $106.81M
+- FDV: $243.84M
 - FDV/MCAP: 2.28 (WARN)
-- Valuation Source: CoinGecko (equity override failed: <urlopen error timed out>)
-- 24h Volume: $897,359
-- 24h Volume/MCAP: 0.84% (LOW)
-- 7d Price Change: 2.25%
-- 30d Price Change: -1.24%
+- Valuation Source: CoinGecko (equity override failed: HTTP Error 404: Not Found)
+- 24h Volume: $650,382
+- 24h Volume/MCAP: 0.61% (LOW)
+- 7d Price Change: 3.02%
+- 30d Price Change: -5.38%
 - Circulating / Max Supply: N/A
-- CoinGecko Market Cap Rank: 215
+- CoinGecko Market Cap Rank: 216
 
 ### Alpha Thesis
 - 稳定币支付基础设施叠加 AI 支付叙事，具备跨场景扩张潜力。
