@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-27T22:47:17.353875+00:00",
+  "generated_at_utc": "2026-12-28T02:40:54.361041+00:00",
   "items": [
     {
-      "run_ts_utc": "2026-12-27T22:47:17.353875+00:00",
+      "run_ts_utc": "2026-12-28T02:40:54.361041+00:00",
       "project": {
         "symbol": "HYPE",
         "name": "Hyperliquid",
@@ -31,30 +31,30 @@
         "name": "Hyperliquid",
         "symbol": "HYPE",
         "market_cap_rank": 10,
-        "price_usd": 69.3,
-        "market_cap_usd": 16283380393,
-        "fdv_usd": 65679930449,
-        "volume_24h_usd": 284206325,
-        "circulating_supply": 235010697.47236323,
-        "total_supply": 947928863.1910765,
+        "price_usd": 69.12,
+        "market_cap_usd": 16243133016,
+        "fdv_usd": 65523916521,
+        "volume_24h_usd": 333952724,
+        "circulating_supply": 234986475.12666965,
+        "total_supply": 947922679.9967251,
         "max_supply": 1000000000.0,
-        "price_change_7d_pct": 3.45901,
-        "price_change_30d_pct": 8.32188,
-        "return_30d_from_chart": 0.09044675209352016,
-        "ath_change_pct": -29.25489,
-        "last_updated": "2026-12-27T22:45:53.000Z"
+        "price_change_7d_pct": 3.7416,
+        "price_change_30d_pct": 6.9653,
+        "return_30d_from_chart": 0.10145762564263339,
+        "ath_change_pct": -29.4389,
+        "last_updated": "2026-12-28T02:38:50.000Z"
       },
       "derived": {
-        "fdv_to_mcap": 4.033556231188635,
-        "volume_to_mcap": 0.017453766855571116,
-        "circulating_ratio_to_max": 0.23501069747236322,
+        "fdv_to_mcap": 4.033945696095505,
+        "volume_to_mcap": 0.020559625022527735,
+        "circulating_ratio_to_max": 0.23498647512666965,
         "valuation_label": "WARN",
-        "liquidity_label": "LOW",
+        "liquidity_label": "NORMAL",
         "valuation_note": "CoinGecko"
       }
     },
     {
-      "run_ts_utc": "2026-12-27T22:47:17.353875+00:00",
+      "run_ts_utc": "2026-12-28T02:40:54.361041+00:00",
       "project": {
         "symbol": "BNKR",
         "name": "BankrCoin",
@@ -82,23 +82,23 @@
         "coingecko_id": "bankercoin-2",
         "name": "BankrCoin",
         "symbol": "BNKR",
-        "market_cap_rank": 705,
-        "price_usd": 0.00020182,
-        "market_cap_usd": 20185176,
-        "fdv_usd": 20185176,
-        "volume_24h_usd": 2819916,
+        "market_cap_rank": 673,
+        "price_usd": 0.0002101,
+        "market_cap_usd": 21009768,
+        "fdv_usd": 21009768,
+        "volume_24h_usd": 3030395,
         "circulating_supply": 100000000000.0,
         "total_supply": 100000000000.0,
         "max_supply": 100000000000.0,
-        "price_change_7d_pct": 20.63649,
-        "price_change_30d_pct": -2.82185,
-        "return_30d_from_chart": -0.023466224326713414,
-        "ath_change_pct": -83.19446,
-        "last_updated": "2026-12-27T22:46:54.000Z"
+        "price_change_7d_pct": 26.90685,
+        "price_change_30d_pct": 0.81644,
+        "return_30d_from_chart": 0.03607800358687774,
+        "ath_change_pct": -82.50561,
+        "last_updated": "2026-12-28T02:38:50.000Z"
       },
       "derived": {
         "fdv_to_mcap": 1.0,
-        "volume_to_mcap": 0.13970232412142455,
+        "volume_to_mcap": 0.14423743279792522,
         "circulating_ratio_to_max": 1.0,
         "valuation_label": "OK",
         "liquidity_label": "NORMAL",
@@ -106,7 +106,7 @@
       }
     },
     {
-      "run_ts_utc": "2026-12-27T22:47:17.353875+00:00",
+      "run_ts_utc": "2026-12-28T02:40:54.361041+00:00",
       "project": {
         "symbol": "CRCLX",
         "name": "Circle xStock",
@@ -144,26 +144,26 @@
         "coingecko_id": "circle-xstock",
         "name": "Circle xStock",
         "symbol": "CRCLX",
-        "market_cap_rank": 215,
-        "price_usd": 47.68,
-        "market_cap_usd": 106362637,
-        "fdv_usd": 242824444,
-        "volume_24h_usd": 1049198,
-        "circulating_supply": 2230816.8284277087,
-        "total_supply": 5092924.275553305,
+        "market_cap_rank": 216,
+        "price_usd": 46.89,
+        "market_cap_usd": 104515886,
+        "fdv_usd": 238804877,
+        "volume_24h_usd": 1345092,
+        "circulating_supply": 2228980.8284245087,
+        "total_supply": 5092924.275550445,
         "max_supply": null,
-        "price_change_7d_pct": 2.80639,
-        "price_change_30d_pct": -3.81575,
-        "return_30d_from_chart": -0.03799015790378113,
-        "ath_change_pct": -81.45821,
-        "last_updated": "2026-12-27T22:46:54.000Z"
+        "price_change_7d_pct": 1.95061,
+        "price_change_30d_pct": -5.85983,
+        "return_30d_from_chart": -0.04819900726100812,
+        "ath_change_pct": -81.7641,
+        "last_updated": "2026-12-28T02:39:58.000Z"
       },
       "derived": {
-        "fdv_to_mcap": 2.2829863084346056,
-        "volume_to_mcap": 0.009864347383564776,
+        "fdv_to_mcap": 2.2848667904896294,
+        "volume_to_mcap": 0.012869737333518849,
         "circulating_ratio_to_max": null,
         "valuation_label": "WARN",
-        "liquidity_label": "LOW",
+        "liquidity_label": "NORMAL",
         "valuation_note": "CoinGecko (equity override failed: HTTP Error 404: Not Found)"
       }
     }
